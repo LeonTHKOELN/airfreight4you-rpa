@@ -1,0 +1,15 @@
+# UiPath
+.local/
+.tmh/
+.settings/
+*.nupkg
+.screenshots/
+
+# Testumgebung nicht ins Repo (liegt lokal)
+K1_Testumgebung/
+Daten/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
