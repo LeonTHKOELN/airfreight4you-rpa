@@ -13,7 +13,7 @@ erkennt fehlerhafte Datensätze und legt verarbeitete Manifeste in `Daten/Verarb
 | `docs/Workflow-Entwurf.md` | Aufbau des Roboters: Workflows, Argumente, Ablauf, Selektoren, Ausnahmebehandlung |
 | `docs/Testmatrix.md` | Alle 27 Testsendungen mit erwartetem Ergebnis (21 erfolgreich, 6 Ausnahmen) |
 | `docs/Annahmen-und-Grenzen.md` | Annahmen, Vereinfachungen, Grenzen (für die Abschlusspräsentation) |
-| *(später)* UiPath-Projektdateien | `project.json`, `Main.xaml` usw., per Git aus Studio / Studio Web |
+| `solution/` | UiPath-Lösung aus Studio Web (entpackte `.uis`), Projekt in `solution/RPA Workflow/` |
 
 ## Einrichtung (Kurzfassung)
 

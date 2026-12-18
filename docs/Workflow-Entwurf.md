@@ -3,8 +3,23 @@
 Projekttyp: **RPA Workflow, plattformübergreifend (Crossplatform)**. Nur moderne Activities
 verwenden (Use Application/Browser, Type Into, Click, Get Attribute, Select Item, Read CSV …).
 
-Die Ausdrücke unten sind in **C#** geschrieben. Falls euer Projekt VB nutzt, steht die
-VB-Variante daneben, wo sie abweicht.
+**Unser Projekt nutzt VB** (`"expressionLanguage": "VisualBasic"` in `project.json`).
+Die Tabellen unten zeigen C#; die VB-Fassung aller wichtigen Ausdrücke steht direkt hier:
+
+| Zweck | VB-Ausdruck |
+|---|---|
+| `strEingang` | `Path.Combine(in_BasisOrdner, "Daten", "Eingang")` |
+| `strVerarbeitet` | `Path.Combine(in_BasisOrdner, "Daten", "Verarbeitet")` |
+| `strCargoLineUrl` | `New Uri(Path.Combine(in_BasisOrdner, "CargoLine", "cargoline.html")).AbsoluteUri` |
+| `strProtokoll` | `Path.Combine(in_BasisOrdner, "Daten", "Protokoll_" & Now.ToString("yyyyMMdd_HHmmss") & ".csv")` |
+| `arrManifeste` | `Directory.GetFiles(strEingang, "*.csv").OrderBy(Function(f) f).ToArray()` |
+| `strAwb` | `in_Zeile("AWB").ToString.Trim` |
+| `strPraefix` | `If(strAwb.Contains("-"), strAwb.Split("-"c)(0), strAwb)` |
+| `strNummer` | `If(strAwb.Contains("-"), strAwb.Split("-"c)(1), "")` |
+| `strGewicht` | `in_Zeile("Gewicht_kg").ToString.Trim.Replace(".", "")` |
+| Sonderfracht | `If(code = "", "keine", If(code = "DGR", "DGR – Gefahrgut", If(code = "PER", "PER – Kühlgut (verderblich)", If(code = "VAL", "VAL – Wertfracht", "UNBEKANNT"))))` |
+| Endstatus erreicht | `{"erfolg", "fehler"}.Contains(strStatus)` |
+| Ergebnis | `If(strStatus = "erfolg", "erfasst", "abgelehnt")` |
 
 ---
 
