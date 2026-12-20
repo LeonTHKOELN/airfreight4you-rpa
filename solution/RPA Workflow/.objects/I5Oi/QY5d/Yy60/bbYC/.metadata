@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Fehler Pflichtfeld feh…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "bbYCkTrzokC37oQXNn8Bmw",
+  "Reference": "YX5AigRiaUeWeSrWIC7Chg/bbYCkTrzokC37oQXNn8Bmw",
+  "ParentRef": "YX5AigRiaUeWeSrWIC7Chg/Yy60t0RikkKbDi3gA__7Hw",
+  "Created": "2026-12-20T12:03:37.4993259Z",
+  "Updated": "2026-12-20T12:03:37.4993259Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

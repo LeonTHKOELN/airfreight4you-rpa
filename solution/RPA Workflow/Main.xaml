@@ -44,6 +44,7 @@
       <x:String>System.Security</x:String>
       <x:String>UiPath.UIAutomationNext.Contracts</x:String>
       <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
     </scg:List>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -98,13 +99,16 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:ManualTrigger>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge CargoLine – Testsystem" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="680,234" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge CargoLine – Testsystem" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="680,282" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Ausführen" sap:VirtualizedContainerService.HintSize="680,168" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence DisplayName="Ausführen" sap:VirtualizedContainerService.HintSize="680,216" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="strTest" />
+            </Sequence.Variables>
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -152,6 +156,16 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </uix:NClick>
+            <uix:NGetText DisplayName="Get Text 'Fehler Pflichtfeld feh…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="" ContentHash="AxIkc-mTC0OFsoUJUs0-Ew" DesignTimeRectangle="403, 882, 1133, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='meldung' tag='DIV' /&gt;" Guid="1e631bda-89c5-4b28-b504-74cf20b34776" InformativeScreenshot="6981d9c8ee48582b299d81fdbaf7170c.jpg" Reference="YX5AigRiaUeWeSrWIC7Chg/bbYCkTrzokC37oQXNn8Bmw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='CargoLine – Testsystem' /&gt;" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NGetText>
           </Sequence>
         </ActivityAction>
       </uix:NApplicationCard.Body>
