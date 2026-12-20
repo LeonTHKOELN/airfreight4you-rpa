@@ -15,6 +15,12 @@ Entwurf für die Abschlusspräsentation – im Team abstimmen.
   und übernimmt deren Fehlermeldung ins Protokoll.
 - Verarbeitungsreihenfolge alphabetisch; damit läuft ein `_Nachtrag` nach dem Hauptmanifest.
 
+- **Browser:** Entwickelt und getestet mit **Microsoft Edge** (Chromium, UiPath-Erweiterung, Zugriff auf
+  Datei-URLs erlaubt), da auf dem Testrechner kein Chrome verfügbar war. Für Chrome genügt es, im
+  Browser-Block den Browser auf Chrome umzustellen (Selektoren arbeiten nur mit festen IDs).
+- **Startzustand:** Vor dem Lauf ist kein CargoLine-Tab geöffnet; der Roboter öffnet CargoLine selbst und meldet sich an.
+- **Nachträge** (`_Nachtrag`) werden immer nach den Hauptmanifesten verarbeitet.
+
 ## Vereinfachungen (PoC, nicht produktionsreif)
 
 - Zugangsdaten als Argument statt sicher im Orchestrator (Credential Asset).
