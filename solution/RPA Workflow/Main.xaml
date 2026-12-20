@@ -98,13 +98,13 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:ManualTrigger>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge CargoLine – Testsystem" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="680,138" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge CargoLine – Testsystem" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="680,234" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Ausführen" sap:VirtualizedContainerService.HintSize="680,72" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence DisplayName="Ausführen" sap:VirtualizedContainerService.HintSize="680,168" sap2010:WorkflowViewState.IdRef="Sequence_2">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -126,6 +126,32 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Passwort'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Text="[in_Passwort]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="" ContentHash="poD_mOYrMEuMjLXVfZBZfQ" DesignTimeRectangle="732, 488, 473, 45" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='passwort' tag='INPUT' type='password' class='' aaname='Passwort' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5f2a5766-1e2f-4d2e-a167-2b5b8776f993" InformativeScreenshot="63ecc4b0fe7d85ff897d83603c8a7186.jpg" Reference="YX5AigRiaUeWeSrWIC7Chg/WWo5vxUNJEyFfnPXIGc2qw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='CargoLine – Testsystem' /&gt;" SearchSteps="FuzzySelector" Version="V7" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="732, 459, 473, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Passwort' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Passwort' /&gt;" Guid="03f05a08-0b67-40ff-8c63-9881d6639e2f" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Anmelden'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="650,48" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e1bbccdb-a266-426a-8933-6b1a5ca7286a" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="" ContentHash="TaWNiySuIE265RKcvq6ZRA" DesignTimeRectangle="732, 553, 122, 47" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='btn-anmelden' tag='BUTTON' /&gt;" Guid="abf144a6-8d07-4a60-a6ee-935ee93467af" InformativeScreenshot="e30d1b3ca29f4c2109131792f7987c1a.jpg" Reference="YX5AigRiaUeWeSrWIC7Chg/FQiFKwJS5k-JCZQ_DC6SgQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='CargoLine – Testsystem' /&gt;" SearchSteps="Selector" Version="V7" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NClick>
           </Sequence>
         </ActivityAction>
       </uix:NApplicationCard.Body>

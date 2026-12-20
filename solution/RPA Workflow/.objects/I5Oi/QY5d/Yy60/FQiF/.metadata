@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Anmelden",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "FQiFKwJS5k-JCZQ_DC6SgQ",
+  "Reference": "YX5AigRiaUeWeSrWIC7Chg/FQiFKwJS5k-JCZQ_DC6SgQ",
+  "ParentRef": "YX5AigRiaUeWeSrWIC7Chg/Yy60t0RikkKbDi3gA__7Hw",
+  "Created": "2026-12-20T11:57:05.7473511Z",
+  "Updated": "2026-12-20T11:57:05.7473511Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
