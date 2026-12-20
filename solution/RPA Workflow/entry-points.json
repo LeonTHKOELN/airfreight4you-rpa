@@ -4,7 +4,28 @@
     {
       "filePath": "Main.xaml",
       "uniqueId": "dbbb0c5c-32c3-4656-b40a-bd6892149a7b",
-      "type": "process"
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_Passwort": {
+            "type": "string",
+            "x-default-expression": "\"Cargo2026\"",
+            "default": "Cargo2026"
+          },
+          "in_Benutzer": {
+            "type": "string",
+            "x-default-expression": "\"import01\"",
+            "default": "import01"
+          },
+          "in_BasisOrdner": {
+            "type": "string",
+            "x-default-expression": "\"C:\\RPA\\GMO_2026_RPA_PoC\"",
+            "default": "C:\\RPA\\GMO_2026_RPA_PoC"
+          }
+        },
+        "required": []
+      }
     }
   ]
 }

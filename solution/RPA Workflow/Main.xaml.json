@@ -1,0 +1,45 @@
+{
+  "DisplayName": "Main",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_Passwort",
+      "DisplayName": "in_Passwort",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "\"Cargo2026\"",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_Benutzer",
+      "DisplayName": "in_Benutzer",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "\"import01\"",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_BasisOrdner",
+      "DisplayName": "in_BasisOrdner",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "\"C:\\RPA\\GMO_2026_RPA_PoC\"",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}
