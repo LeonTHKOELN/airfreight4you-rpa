@@ -26,5 +26,15 @@ erkennt fehlerhafte Datensätze und legt verarbeitete Manifeste in `Daten/Verarb
 5. Vor jedem vollständigen Testlauf: CargoLine → Einstellungen → Daten zurücksetzen und
    Manifeste aus `Daten/Verarbeitet` zurück nach `Daten/Eingang` legen.
 
+## Bot starten
+
+1. UiPath Studio öffnen → **Lokales Projekt öffnen** → `solution/RPA Workflow/project.json`.
+2. Im Reiter **Argumente** den Standardwert von `in_BasisOrdner` auf den eigenen Ordner setzen.
+3. CargoLine zurücksetzen und **alle CargoLine-Tabs schließen** (der Bot öffnet selbst einen).
+4. **Ausführen**. Protokoll: `Daten/Protokolle/Protokoll_<Datum>.csv` (Zusammenfassung oben).
+
+**Browser:** Entwickelt mit **Microsoft Edge**. Für Chrome im Block „Edge CargoLine – Testsystem“
+den Browser auf Chrome umstellen und die Anwendung einmal neu anzeigen (Indicate).
+
 **Hinweis:** Auf einem Intel-Mac läuft UiPath nicht. Bauen in Studio Web geht, ausführen und
 testen auf einem Windows-Rechner (Team oder Rechnerpool) bzw. einem Mac mit Apple-Chip.
