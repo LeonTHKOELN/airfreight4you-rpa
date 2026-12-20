@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge CargoLine – Testsystem",
+  "Type": "App",
+  "Id": "I5OirBS3mUC18mZ4b0PYrA",
+  "Reference": "YX5AigRiaUeWeSrWIC7Chg/I5OirBS3mUC18mZ4b0PYrA",
+  "Created": "2026-12-20T11:47:44.1790609Z",
+  "Updated": "2026-12-20T11:47:44.1790609Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,6 +1,5 @@
 {
-  "ProjectType": "Process",
   "Name": "RPA Workflow",
-  "Description": null,
+  "ProjectType": "Process",
   "MainFile": "Main.xaml"
 }
